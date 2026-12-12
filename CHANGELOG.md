@@ -6,6 +6,8 @@ All notable changes to [bpmnlint](https://github.com/bpmn-io/bpmnlint) are docum
 
 ___Note:__ Yet to be released changes appear here._
 
+* `FEAT`: add `no-duplicate-names` rule to report activities and events sharing a name within a process ([#153](https://github.com/bpmn-io/bpmnlint/issues/153))
+
 ## 12.2.0
 
 * `FEAT`: add `no-multi-instance-termination` rule to warn about terminate end events inside multi-instance subprocesses; include it in the `recommended` ruleset ([#223](https://github.com/bpmn-io/bpmnlint/issues/223))

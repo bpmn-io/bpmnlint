@@ -12,6 +12,7 @@ const allRules = [
   'no-bpmndi',
   'no-complex-gateway',
   'no-disconnected',
+  'no-duplicate-names',
   'no-duplicate-sequence-flows',
   'no-gateway-join-fork',
   'no-implicit-end',

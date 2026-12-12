@@ -13,6 +13,7 @@ This library implements the following lint rules:
 * [Label Required](./label-required.md)
 * [No Complex Gateway](./no-complex-gateway.md)
 * [No Disconnected](./no-disconnected.md)
+* [No Duplicate Names](./no-duplicate-names.md)
 * [No Duplicate Sequence Flows](./no-duplicate-sequence-flows.md)
 * [No Gateway Join Fork](./no-gateway-join-fork.md)
 * [No Implicit Start](./no-implicit-start.md)
